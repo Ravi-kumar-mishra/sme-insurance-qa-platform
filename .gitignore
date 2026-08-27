@@ -1,0 +1,17 @@
+# Environment variables & secrets
+.env
+
+# Python compilation and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Local databases & logs
+*.log
+.qdrant/
